@@ -36,6 +36,6 @@ git push # update remote repo
  * release - 'branches' stable releases
 
 2. GIT-like
- * master - stable releases (rare merging from develop)
- * develop - shared version under development (frequent merging from issue specific branches)
- * issue22, issue10, hotfix1 - issue specific branches, main working area, usually not shared
+ * master - stable releases (rare merging from develop), long living
+ * develop - version under development (frequent merging from issue specific branches), shared, long living
+ * topic branches - multiple issue specific branches, main working area, usually not shared, short living

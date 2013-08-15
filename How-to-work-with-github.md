@@ -9,7 +9,7 @@ git pull # merge remote repo into local repo
 git push # update remote repo
 </code></pre>
 
-2. More sophisticated: work with nansencenter/nansat and branch
+2. More sophisticated: work with nansencenter/nansat and branches
 <pre><code>
 git clone https://github.com:nansencenter/nansat.git nansat # make local repo
 git checkout -b issue22 # make a branch for curent issue

@@ -17,7 +17,7 @@ git checkout -b issue22 # make a branch for curent issue
 git commit -am 'some message'
 git checkout master # switch back to master branch
 git pull # update local master branch
-git merge issue22 # merge issue specific branch into master branch
+git merge issue22 --no-ff # merge issue specific branch into master branch (keep history about branching)
 git push # update remote repo
 </code></pre>
 

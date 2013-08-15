@@ -1,4 +1,4 @@
-Several scenarios are available:
+# Several scenarios of merging are available:
 
 1. Simplest: work directly with nansencenter/nansat:master
 <pre><code>
@@ -28,3 +28,9 @@ git push # update remote repo
 # submit pull request akorosov/nansat ==> nansencenter/nansat for updating the main repo
 # submit and accept pull request nansencenter/nansat ==> akorosov/nansat for updating your own repo
 </code></pre>
+
+# Several scenarios of branching are available:
+
+1. SVN-like
+ * master - 'trunk' main working area
+ * release - 'branches' stable releases

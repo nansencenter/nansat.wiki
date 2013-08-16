@@ -1,4 +1,4 @@
-![ ](www.nersc.no/~antonk/github.png)
+![github structure](http://www.nersc.no/~antonk/github.png)
 
 # Several scenarios of merging are available:
 

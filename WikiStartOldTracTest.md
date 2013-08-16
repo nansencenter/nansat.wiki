@@ -13,9 +13,7 @@ Nansat is a **framework** which:
 
 Nansat is heavily based on **GDAL** (and Numpy, Scipy, Matplotlib, PIL, Basemap).
 
-[Download](https://svn.nersc.no/nansat/wiki/Download)
-
-*  [Download](https://svn.nersc.no/nansat/wiki/Download) - download Nansat source code
+* [Download](https://svn.nersc.no/nansat/wiki/Download) - download Nansat source code
 * [Requirements](https://svn.nersc.no/nansat/wiki/Install/Requirements) - list of required software and installation hints
 * [Install Nansat](https://svn.nersc.no/nansat/wiki/Install/Nansat) - how to install Nansat
 * [Tutorial](https://github.com/nansencenter/nansat/blob/master/tutorial/tutorial.py) - one page of code with examples and exhaustive explanations
@@ -23,9 +21,9 @@ Nansat is heavily based on **GDAL** (and Numpy, Scipy, Matplotlib, PIL, Basemap)
 * [BugReport](https://github.com/nansencenter/nansat/issues?state=closed) - submit a ticket with bug/improvement description
 * [API reference] - brief description of Nansat classes and detailed documentation of every method
 * For developers
- * [[https://groups.google.com/forum/#!forum/nansat-dev |nansat-dev]] - mailing list and forum
+ * [nansat-dev](https://groups.google.com/forum/#!forum/nansat-dev) - mailing list and forum
  * [GeneralDescription](https://svn.nersc.no/nansat/wiki/GeneralDescription) 
- * Programming conventions](https://svn.nersc.no/nansat/wiki/Conventions)
+ * [Programming conventions](https://svn.nersc.no/nansat/wiki/Conventions)
  * [How to create a new mapper](https://svn.nersc.no/nansat/wiki/Design/Mappers) - instructions on how to add new satellites/sensors/data types
  * [GDAL data model](http://gdal.org/gdal_datamodel.html)
  * [GDAL VRT file tutorial](http://www.gdal.org/gdal_vrttut.html)

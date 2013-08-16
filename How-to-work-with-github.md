@@ -1,3 +1,4 @@
+
 # Several scenarios of merging are available:
 
 1. Simplest: work directly with nansencenter/nansat:master

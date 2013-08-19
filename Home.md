@@ -14,7 +14,7 @@ Nansat is a **framework** which:
 Nansat is heavily based on **GDAL** (and Numpy, Scipy, Matplotlib, PIL, Basemap).
 
 * [Download](wiki/Download) - download Nansat source code
-* [Requirements](https://svn.nersc.no/nansat/wiki/Nansat/Install/Requirements) - list of required software and installation hints
+* [Requirements](wiki/Required-libs) - list of required software and installation hints
 * [Install Nansat](https://svn.nersc.no/nansat/wiki/Nansat/Install/Nansat) - how to install Nansat
 * [Tutorial](https://github.com/nansencenter/nansat/blob/master/tutorial/tutorial.py) - one page of code with examples and exhaustive explanations
 * [SupportedData](https://svn.nersc.no/nansat/wiki/Nansat/SupportedData) - list of supported satellites, sensors, formats, levels

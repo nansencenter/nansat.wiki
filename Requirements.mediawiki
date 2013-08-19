@@ -1,0 +1,15 @@
+= Required libs =
+These are external packages which you will need to install before installing Nansat:
+* [http://www.python.org/ Python (2.6 or higher)]
+* [http://www.numpy.org/ Numpy]
+* [http://scipy.org/SciPy Scipy]
+* [http://matplotlib.org/ Matplotlib]
+* [http://matplotlib.org/basemap/ Basemap]
+* [http://www.pythonware.com/products/pil/ Python Imaging Library (PIL)]
+* [http://www.gdal.org GDAL]
+
+The most tricky part is to install GDAL. One can find pre-build binaries avaialble for different platforms, however we recommend to download source and build GDAL on your computer. Some hints are given on the [http://trac.osgeo.org/gdal/wiki/BuildHints GDAL web-site] and we also share our experience in building and installation of GDAL and other libraries on the following platforms:
+
+  * [wiki:Nansat/Install/Linux/Ubuntu12 Ubuntu12.04 and 12.10]
+  * [wiki:Nansat/Install/Linux/CentOS6 CentOS6]
+  * [wiki:Nansat/Install/MACOS/MountainLion MacOS]

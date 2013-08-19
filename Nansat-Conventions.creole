@@ -1,0 +1,84 @@
+== Branching and merging ==
+
+== General conventions ==
+ * Python coding style should follow [http://www.python.org/dev/peps/pep-0008/ PEP-8 (General style guide)] and [http://www.python.org/dev/peps/pep-0257/ PEP-257 (Docstrings) ]
+ * VKW, VRT, WKT, SRS, are always written with capital letters (both in variable and method names)
+ * a variable that has GDALDataset should always have the full word 'dataset' or 'Dataset' (memDataset, rawVRTDatset, srcDataset)
+ * source and destination are prefixed as 'src' and 'dst' (srcDataset, srcRasterXSize)
+ * variable name should be identical to names of GDAL methods/attributes (with low-case first letter) rasterXSize
+ * when a variable points to a string with name it should contain 'name' or 'Name'. Use 'fileName' or '!FileName' for filenames.   (Though 'filename' as input to GDAL may actually also be a URL)
+ * when a variable points to a GDALDriver it should contain 'driver' or 'Driver'
+ * each band shall have a metadata variable 'time' which is a Python Datetime object. It is the responsibility of the mappers to add this.
+ * band numbers should be called 'bandNo' or e.g. 'dstBandNo' when prefixed
+ * GDAL bands should be called 'band' or e.g. 'dstBand'  when prefixed (GDAL is actually in-consequent here: gdal.Dataset.!GetRasterBand returns a 'Band'-object; hence 'Band' is the name of the class and the Python datatype)
+ * Reasons to create a private method are: this piece of code is executed several time OR this piece of code is logically separate and large and for transparancy it should be moved away. Otherwise private methods are not needed and the code should be included into the calling function and comments about the operation should be added.
+ * We should agree on the order in which the methods (and parameters) are defined in a module. Alphabetically? Grouped "thematically"?
+ * Keys of dictionaries are always in !CamelCase. It is not possible to mix with !ClassName because keys are always in quotes. If a key refers to a VRT tag name the name should be identical. Examples: !BandName, !LongName, !DataType, !ScaleRatio, LUT, NODATA, !SourceFilename, etc
+ * When longitude and latitude are input to (or output from) a function, they should be given in this order: (lon, lat). These variables should always be named 'lon' and 'lat' (i.e. never 'long').
+ * Single quotes should be used consistently instead of double quotes (except for cases where quotes are required)
+ * GNU v3 licence should be inserted in all files. Mappers should have a standard header like this:
+{{{
+# Name:         mapper_asar.py
+# Purpose:      Mapper for Envisat/ASAR data
+# Authors:      Asuka Yamakava, Anton Korosov
+# Licence:      This file is part of NANSAT. You can redistribute it or modify
+#               under the terms of GNU General Public License, v.3
+#               http://www.gnu.org/licenses/gpl-3.0.html
+#
+# <Additional mapper/format specific links and information>
+}}}
+
+ * Docstrings should be given in the Numpy style:
+{{{
+def some_function(start = 0, stop, step = 1):
+    '''Return evenly spaced values within a given interval.
+    
+    Values are generated within the half-open interval ''[start, stop)''
+    (in other words, the interval including 'start' but excluding 'stop').
+    For integer arguments the function is equivalent to the Python built-in
+    'range <http://docs.python.org/lib/built-in-funcs.html>'_ function,
+    but returns a ndarray rather than a list.
+    
+    Parameters
+    ----------
+    start : number, optional
+        Start of interval.  The interval includes this value.  The default
+        start value is 0.
+    stop : number
+        End of interval.  The interval does not include this value.
+    step : number, optional
+        Spacing between values.  For any output 'out', this is the distance
+        between two adjacent values, ''out[i+1] - out[i]''.  The default
+        step size is 1.  If 'step' is specified, 'start' must also be given.
+    dtype : dtype
+        The type of the output array.  If 'dtype' is not given, infer the data
+        type from the other input arguments.
+    
+    Returns
+    -------
+    out : ndarray
+        Array of evenly spaced values.
+    
+        For floating point arguments, the length of the result is
+        ''ceil((stop - start)/step)''.  Because of floating point overflow,
+        this rule may result in the last element of 'out' being greater
+        than 'stop'.
+
+    Modifies
+    -------
+    self.vrt : VRT Dataset
+        RasterXSize and RasterYSaize are changed in the the current
+        VRT dataset
+    
+    See Also
+    --------
+    linspace : Evenly spaced numbers with careful handling of endpoints.
+    ogrid: Arrays of evenly spaced numbers in N-dimensions
+    mgrid: Grid-shaped arrays of evenly spaced numbers in N-dimensions
+    
+    Examples
+    --------
+    >>> np.arange(3)
+    array([0, 1, 2])
+'''
+}}}

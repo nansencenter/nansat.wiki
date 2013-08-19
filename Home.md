@@ -23,7 +23,7 @@ Nansat is heavily based on **GDAL** (and Numpy, Scipy, Matplotlib, PIL, Basemap)
 * For developers
  * [nansat-dev](https://groups.google.com/forum/#!forum/nansat-dev) - mailing list and forum
  * [GeneralDescription](https://svn.nersc.no/nansat/wiki/Nansat/GeneralDescription) 
- * [Programming conventions](https://svn.nersc.no/nansat/wiki/Nansat/Conventions)
+ * [Programming conventions](wiki/Nansat-Conventions)
  * [How to create a new mapper](https://svn.nersc.no/nansat/wiki/Nansat/Design/Mappers) - instructions on how to add new satellites/sensors/data types
  * [GDAL data model](http://gdal.org/gdal_datamodel.html)
  * [GDAL VRT file tutorial](http://www.gdal.org/gdal_vrttut.html)

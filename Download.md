@@ -1,4 +1,4 @@
-### Stable version:
+### Latest stable version:
  * [Download ZIP](https://github.com/nansencenter/nansat/archive/master.zip)
 
 ### Version under development:

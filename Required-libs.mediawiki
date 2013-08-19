@@ -1,4 +1,3 @@
-= Required libs =
 These are external packages which you will need to install before installing Nansat:
 * [http://www.python.org/ Python (2.6 or higher)]
 * [http://www.numpy.org/ Numpy]

@@ -1,7 +1,15 @@
-== Branching and merging ==
+### Branching and merging
+1. The following scheme of branches is accepted:
+ 1. **master** - numbered releases of the code. Never edited. Merged from **develop**. Long living.
+ 1. **develop** - rather stable version of code under development. Never edited. Merged from topic specific branches. Long living.
+ 1. **issue22** - topic specific branches. Main working area. Short living. Merged into **develop**.
+1. Never edit code in the **master** or **develop** branch. Always make a new branch for your edits.
+1. New branch should be very specific to only one problem. It should be really short living. 
+1. Commit often.
+1. Branch often. Merge after completion of the task for this branch.
 
-== General conventions ==
- * Python coding style should follow [http://www.python.org/dev/peps/pep-0008/ PEP-8 (General style guide)] and [http://www.python.org/dev/peps/pep-0257/ PEP-257 (Docstrings) ]
+### General conventions
+ * Python coding style should follow [PEP-8 (General style guide)](http://www.python.org/dev/peps/pep-0008/)  and [PEP-257 (Docstrings)](http://www.python.org/dev/peps/pep-0257/)
  * VKW, VRT, WKT, SRS, are always written with capital letters (both in variable and method names)
  * a variable that has GDALDataset should always have the full word 'dataset' or 'Dataset' (memDataset, rawVRTDatset, srcDataset)
  * source and destination are prefixed as 'src' and 'dst' (srcDataset, srcRasterXSize)
@@ -17,7 +25,7 @@
  * When longitude and latitude are input to (or output from) a function, they should be given in this order: (lon, lat). These variables should always be named 'lon' and 'lat' (i.e. never 'long').
  * Single quotes should be used consistently instead of double quotes (except for cases where quotes are required)
  * GNU v3 licence should be inserted in all files. Mappers should have a standard header like this:
-{{{
+<pre><code>
 # Name:         mapper_asar.py
 # Purpose:      Mapper for Envisat/ASAR data
 # Authors:      Asuka Yamakava, Anton Korosov
@@ -25,11 +33,11 @@
 #               under the terms of GNU General Public License, v.3
 #               http://www.gnu.org/licenses/gpl-3.0.html
 #
-# <Additional mapper/format specific links and information>
-}}}
+# Additional mapper/format specific links and information...
+</code></pre>
 
  * Docstrings should be given in the Numpy style:
-{{{
+<pre><code>
 def some_function(start = 0, stop, step = 1):
     '''Return evenly spaced values within a given interval.
     
@@ -81,4 +89,4 @@ def some_function(start = 0, stop, step = 1):
     >>> np.arange(3)
     array([0, 1, 2])
 '''
-}}}
+</code></pre>

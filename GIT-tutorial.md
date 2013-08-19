@@ -1,0 +1,25 @@
+Typical workflow:
+<pre><code>
+# get the copy of the repository into dir nansat
+git clone https://github.com/nansencenter/nansat.git nansat
+# go to the dir with nansat
+cd nansat
+# switch to the develop barcnh
+git checkout develop
+# make new branch for your own work on some part of the ticket22
+git checkout -b issue22-vrt-bug
+# edit the code
+git commit -am '1st commit'
+# edit the code
+git commit -am '2nd commit'
+# repeat until the job is done
+# switch back to the develop branch
+git checkout develop
+# merge your edits into the develop branch keeping the history of merging (--no-ff)
+git merge issue22-vrt-bug --no-ff
+# merge remote edits into your develop branch
+git pull
+# edit the code for resolving conflicts if necessary
+# push the latest version back to server
+git push
+</code></pre>

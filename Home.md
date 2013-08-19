@@ -21,6 +21,7 @@ Nansat is heavily based on **GDAL** (and Numpy, Scipy, Matplotlib, PIL, Basemap)
 * [BugReport](https://github.com/nansencenter/nansat/issues?state=closed) - submit a ticket with bug/improvement description
 * [API reference] - brief description of Nansat classes and detailed documentation of every method
 * For developers
+ * [GIT-tutorial](wiki/GIT-tutorial) - brief instructions how to work with GIT with nansat
  * [nansat-dev](https://groups.google.com/forum/#!forum/nansat-dev) - mailing list and forum
  * [GeneralDescription](https://svn.nersc.no/nansat/wiki/Nansat/GeneralDescription) 
  * [Programming conventions](wiki/Nansat-Conventions)

@@ -1,8 +1,8 @@
-## MacOS x10.8 (Mountain Lion)
 ### System specifications:
-  * Python: /python2.7/
+* Python: /python2.7/
+* MacOS x10.8 (Mountain Lion)
 
-#### 1. Instal several libraries using homebrew 
+### 1. Instal several libraries using homebrew 
 
 This link describes how to install scientific python: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
@@ -27,7 +27,7 @@ Finally use pip to install the python packages needed. See the above link for ti
 
 Note: if you're in a virtualenv and try to install gdal using pip, it may not work because the pip version is different from the one installed with homebrew. In this case just make a symbolic link from the site-packages in your virtualenv to the system-wide site-packages for gdal and osgeo.
 
-#### 2. Instal more libraries using MacPorts
+### 2. Instal more libraries using MacPorts
 
 <pre>
 #install MacPorts (free of charge)

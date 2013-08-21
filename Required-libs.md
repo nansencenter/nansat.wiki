@@ -11,4 +11,4 @@ The most tricky part is to install GDAL. One can find pre-build binaries avaialb
 
   * [wiki:Nansat/Install/Linux/Ubuntu12 Ubuntu12.04 and 12.10]
   * [wiki:Nansat/Install/Linux/CentOS6 CentOS6]
-  * [MacOS](wiki/Install-GDAL-on-MacOS) 
+  * [MacOS](Install-GDAL-on-MacOS) 

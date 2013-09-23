@@ -20,6 +20,6 @@ git merge issue22-vrt-bug --no-ff
 # merge remote edits into your develop branch
 git pull
 # edit the code for resolving conflicts if necessary
-# push the latest version back to server (or possibly use instead "git push -u origin <issue#>"
+# push the latest version back to server (or possibly use instead "git push -u origin issue_number"
 git push
 </code></pre>

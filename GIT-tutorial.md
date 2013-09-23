@@ -22,6 +22,6 @@ git pull
 # edit the code for resolving conflicts if necessary
 # push the latest version back to server
 git push
-# and if you wish to create a new branch that does not yet exist, use instead
+# but if you wish to create a new branch that does not yet exist (so as not to disturb the current branch), use instead
 git push -u origin issue_number
 </code></pre>

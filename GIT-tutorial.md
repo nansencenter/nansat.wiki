@@ -4,7 +4,7 @@ Typical workflow:
 git clone https://github.com/nansencenter/nansat.git nansat
 # go to the dir with nansat
 cd nansat
-# switch to the develop barcnh
+# switch to the develop branch
 git checkout develop
 # make new branch for your own work on some part of the ticket22
 git checkout -b issue22-vrt-bug
@@ -22,5 +22,6 @@ git pull
 # edit the code for resolving conflicts if necessary
 # push the latest version back to server
 git push
-# or if the branch does not exist, use instead "git push -u origin issue_number"
+# and if you wish to create a new branch that does not yet exist, use instead
+git push -u origin issue_number
 </code></pre>

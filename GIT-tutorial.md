@@ -4,7 +4,7 @@ Typical workflow:
 git clone https://github.com/nansencenter/nansat.git nansat
 # a few days later, refresh your local repo (to include the upstream changes on github)
 cd nansat ; git fetch
-# after getting familiar with the new install, return to the nansat dir
+# after getting familiar with the new code, return to the nansat dir
 cd nansat
 # switch to the develop branch
 git checkout develop

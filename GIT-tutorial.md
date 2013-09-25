@@ -2,7 +2,7 @@ Typical workflow:
 <pre><code>
 # get the copy of the repository into dir nansat
 git clone https://github.com/nansencenter/nansat.git nansat
-# a few days later, refresh your local repo (to include the upstream changes on github)
+# a few days later, refresh your local repo (to include any upstream changes now on github)
 cd nansat ; git fetch
 # after getting familiar with the new code, return to the nansat dir
 cd nansat

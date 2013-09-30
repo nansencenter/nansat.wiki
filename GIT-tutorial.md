@@ -27,3 +27,5 @@ git push
 # but if you wish to create a new branch that does not yet exist (so as not to disturb the current branch), use instead
 git push -u origin issue_number
 </code></pre>
+
+### More about git [here](http://git-scm.com/documentation)

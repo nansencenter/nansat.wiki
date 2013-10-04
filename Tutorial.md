@@ -70,10 +70,18 @@ Corners (lon, lat):
 <pre><code>
 # Write picture with map of the file location
 n.write_map(oFileName + 'map.png')
+</code></pre>
+
 ![Satellite image footrpint](http://nansencenter.github.io/nansat/images/tutor_map.png)
+
+<pre><code>
 # Write indexed picture with data from the first band
 n.write_figure(oFileName + 'rgb.png', clim='hist')
+</code></pre>
 
+![Indexed image](http://nansencenter.github.io/nansat/images/tutor_rgb.png)
+
+<pre><code>
 # Reproject input image onto map of Norwegian Coast
 # 1. Create domain describing the desired map
 # 2. Transform the original satellite image
@@ -82,7 +90,11 @@ dLatlong = Domain("+proj=latlong +datum=WGS84 +ellps=WGS84 +no_defs",
                   "-te 27 70.2 31 71.5 -ts 2000 2000")
 n.reproject(dLatlong)
 n.write_figure(oFileName + 'pro.png', bands=[1,2,3], clim=[0, 100])
+</code></pre>
 
+![Indexed image](http://nansencenter.github.io/nansat/images/tutor_pro.png)
+
+<pre><code>
 # Export projected satelite image into NetCDF format
 n.export(oFileName + '.nc')
 

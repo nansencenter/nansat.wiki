@@ -79,7 +79,7 @@ n.write_map(oFileName + 'map.png')
 n.write_figure(oFileName + 'rgb.png', clim='hist')
 </code></pre>
 
-![Indexed image](http://nansencenter.github.io/nansat/images/tutor_rgb.png)
+![Indexed image](http://nansencenter.github.io/nansat/images/tutor_.png)
 
 <pre><code>
 # Reproject input image onto map of Norwegian Coast
@@ -104,3 +104,6 @@ n.export(oFileName + '.nc')
 values, lonlat, pixlinCoord =n.get_transect()
 plt.plot(lonlat[0], values[0], '.-');plt.show()
 </code></pre>
+
+![Draw transect](http://nansencenter.github.io/nansat/images/transect_imshow.png)
+![Plot values from transect](http://nansencenter.github.io/nansat/images/transect_plot.png)

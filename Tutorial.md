@@ -70,7 +70,7 @@ Corners (lon, lat):
 <pre><code>
 # Write picture with map of the file location
 n.write_map(oFileName + 'map.png')
-
+![Satellite image footrpint](http://nansencenter.github.io/nansat/images/tutor_map.png)
 # Write indexed picture with data from the first band
 n.write_figure(oFileName + 'rgb.png', clim='hist')
 

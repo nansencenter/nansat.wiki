@@ -19,8 +19,12 @@ git commit -am '2nd commit'
 git checkout develop
 # merge your edits into the develop branch keeping the history of merging (--no-ff)
 git merge issue22-vrt-bug --no-ff
+# get remote edits on your local computer
+git fetch
+# check what has been done on the server before merging
+git diff origin/develop 
 # merge remote edits into your develop branch
-git pull
+git merge origin/develop
 # edit the code for resolving conflicts if necessary
 # push the latest version back to server
 git push

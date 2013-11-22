@@ -9,6 +9,6 @@ These are external packages which you will need to install before installing Nan
 
 The most tricky part is to install GDAL. One can find pre-build binaries avaialble for different platforms, however we recommend to download source and build GDAL on your computer. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints) and we also share our experience in building and installation of GDAL and other libraries on the following platforms:
 
-  * [Ubuntu](Install-Nansat-on-Ubuntu)
+  * [Ubuntu](Install-libraries-on-Ubuntu)
   * [wiki:Nansat/Install/Linux/CentOS6 CentOS6]
-  * [MacOS](Install-GDAL-on-MacOS) 
+  * [MacOS](Install-libraries-on-MacOS) 

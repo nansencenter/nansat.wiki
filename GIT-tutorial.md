@@ -32,4 +32,5 @@ git push
 git push -u origin issue_number
 </code></pre>
 
+![GIT tutorial](http://nansencenter.github.io/nansat/images/git_tutor.png)
 ### More about git [here](http://git-scm.com/documentation)

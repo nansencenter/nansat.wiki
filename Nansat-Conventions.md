@@ -37,7 +37,7 @@
 </code></pre>
 
  * Docstrings should be given in the Numpy style.
- * Available headers are 'Parameters', 'Returns','Other parameters', 'Modifies', 'Crates', 'Raises', 'See also', 'Notes', 'References' and 'Examples'.
+ * Available headers are 'Parameters', 'Returns','Other parameters', 'Modifies', 'Crates', 'Raises', 'See also', 'Notes', 'References' and 'Examples'. see : https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
  * Use '|' to start new line.
 <pre><code>
 def some_function(start = 0, stop, step = 1):

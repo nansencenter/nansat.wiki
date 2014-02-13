@@ -64,3 +64,31 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
 
  1. You will find html files in _build/html
 
+**6. Create html for each method using scipy-sphinx-theme**
+ 1. Copy scipy-sphinx-theme in parents’ folder of nansat. (call ‘method‘ floder)
+ 1. Delete all rst files in the method folder and copy all rst files in the temp folder.
+ 1. Modify all nansat module rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
+
+
+ 1. Modify nansat.rst as:
+
+ 1. Open conf.py and change (blue) and add (red) parameters
+
+
+ 1. Modify layout.html (Line166) as:
+
+  `src="{{ pathto('_static/img/nansat_logo.gif', 1) }}"`
+
+ 1. Put nansat_logo.gif in _build/html/_static/img folder
+
+ 1. Modify index.rst as:
+
+ 1. Compile
+  `make html`
+
+ 1. You will find html files in _build/html
+
+ 1. Create ‘classes’ folder in _build/html and copy all files in class/ _build/html
+
+
+

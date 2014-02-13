@@ -84,6 +84,7 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Modify index.rst as:
 
  1. Compile
+
   `make html`
 
  1. You will find html files in _build/html

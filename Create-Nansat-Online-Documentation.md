@@ -21,22 +21,21 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
 </pre></code>
 * Open docscrape_sphinx.py in numpydoc folder and modify
  1. Line 227 and 228: Add
-<pre><code>
-out += self._str_param_list('Creates')
-out += self._str_param_list('Modifies')
-</pre></code>
+
+`out += self._str_param_list('Creates')
+out += self._str_param_list('Modifies')`
+
 * Open traitsdoc.py in numpydoc folder and modiry
  1. Line 71-72 : Add "'Creates': [ ]," and "'Modifies': [ ],"
  1. Line 93: Add 'Creates', 'Modifies'
-<pre><code>
-for param_list in ('Parameters', 'Traits', 'Methods', 'Returns','Raises', 'Creates', 'Modifies'):
-</pre></code>
+
+`for param_list in ('Parameters', 'Traits', 'Methods', 'Returns','Raises', 'Creates', 'Modifies'):`
+
 * I have done the same modifications to the files in build\lib\numpydoc.
 
 **3. Install numpydoc**
-<pre><code>
-python setup.py install
-</pre></code>
+
+`python setup.py install`
 
 **4. Create rst files for each classes using sphinx-apidoc**
  1. cd parents folder of nansat folder

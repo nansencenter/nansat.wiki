@@ -22,8 +22,8 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
 * Open docscrape_sphinx.py in numpydoc folder and modify
  1. Line 227 and 228: Add
 
-`out += self._str_param_list('Creates')
-out += self._str_param_list('Modifies')`
+`out += self._str_param_list('Creates')`
+`out += self._str_param_list('Modifies')`
 
 * Open traitsdoc.py in numpydoc folder and modiry
  1. Line 71-72 : Add "'Creates': [ ]," and "'Modifies': [ ],"

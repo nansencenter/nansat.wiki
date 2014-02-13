@@ -82,6 +82,58 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Put nansat_logo.gif in _build/html/_static/img folder
 
  1. Modify index.rst as:
+<pre><code>
+Nansat documentation
+=====================
+.. toctree::
+   :maxdepth: 4
+
+Classes
+========
+
+`Domain <classes/nansat.domain.html>`_
+
+`Nansat <classes/nansat.nansat.html>`_
+
+`VRT <classes/nansat.vrt.html>`_
+
+`GeolocationArray <classes/nansat.geolocationarray.html>`_
+
+`Figure <classes/nansat.figure.html>`_
+
+`NansatMap <classes/nansat.nansatmap.html>`_
+
+`NansatShape <classes/nansat.nansatshape.html>`_
+
+`Mosaic <classes/nansat.mosaic.html>`_
+
+Methods
+========
+
+`Domain <nansat.domain.html>`_
+
+`Nansat <nansat.nansat.html>`_
+
+`VRT <nansat.vrt.html>`_
+
+`GeolocationArray <nansat.geolocationarray.html>`_
+
+`Figure <nansat.figure.html>`_
+
+`NansatMap <nansat.nansatmap.html>`_
+
+`NansatShape <nansat.nansatshape.html>`_
+
+`Mosaic <nansat.mosaic.html>`_
+
+Indices and tables
+==================
+
+* :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`
+
+</pre></code>
 
  1. Compile
 

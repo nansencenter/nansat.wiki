@@ -50,6 +50,18 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Copy scipy-sphinx-theme in parents’ folder of nansat. (call ‘class‘ floder)
  1. Delete all rst files in the class folder and copy all rst files in the temp folder.
  1. Modify all nansat class rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
+ From :
+<pre><code>
+.. automodule:: nansat.mosaic
+:members:
+ :undoc-members:
+ :show-inheritance:
+</pre></code>
+ To:
+<pre><code>
+.. autoclass:: nansat.Mosaic
+
+</pre></code>
 
  1. Open conf.py and change and add parameters
 <pre><code>

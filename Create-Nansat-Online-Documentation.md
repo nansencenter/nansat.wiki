@@ -57,7 +57,7 @@ sphinx-apidoc - F - - separate - o temp nansat
 
  1. Modify layout.html (Line28) as:
 <pre><code>
-<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>
+'<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>'
 </pre></code>
  1. Compile
 <pre><code>

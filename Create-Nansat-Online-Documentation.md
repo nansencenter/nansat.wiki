@@ -56,11 +56,11 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
 
  1. Modify layout.html (Line28) as:
 
-`<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
+  `<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
 
  1. Compile
 
-`make html`
+  `make html`
 
  1. You will find html files in _build/html
 

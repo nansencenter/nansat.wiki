@@ -72,9 +72,25 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
 
  1. Modify nansat.rst as:
 
- 1. Open conf.py and change (blue) and add (red) parameters
-
-
+ 1. Open conf.py and change and add parameters
+<pre><code>
+project = u'Nansat'
+copyright = u'2013, Nansen Center'
+version = '0.1' 
+release = '0.1'
+autoclass_content = 'init'
+numpydoc_show_class_members = True
+html_theme_options = {
+    "edit_link": False,
+    "sidebar": None,
+    "scipy_org_logo": False,
+    'navigation_links': True,
+    "rootlinks": [],
+}
+html_use_modindex = True
+html_use_index = True
+html_show_sourcelink = True
+</pre></code>
  1. Modify layout.html (Line166) as:
 
   `src="{{ pathto('_static/img/nansat_logo.gif', 1) }}"`

@@ -4,9 +4,15 @@
  1. scipy-sphinx-theme : https://github.com/scipy/scipy-sphinx-theme
 
 ### Procedure
- **1. Install sphinx**
+**1. Install sphinx**
 <pre><code>
 pip Sphinx install
 </pre></code>
 
- **2. Add ”Modifies” and “Creates” to nampydoc default headers**
+**2. Add ”Modifies” and “Creates” to nampydoc default headers**
+* Open docscrapy.py in numpydoc folder and modify
+ 1. Line 108 : Add "'Creates': [ ]," and " 'Modifies': [ ],"
+ 1. Line 295 : Add "'Creates','Modifies'"
+<pre><code>
+if section in ('Parameters', 'Returns', 'Raises', 'Warns', 'Other Parameters', 'Attributes', 'Methods', 'Creates', 'Modifies'):
+</pre></code>

@@ -30,7 +30,7 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Line 71-72 : Add "'Creates': [ ]," and "'Modifies': [ ],"
  1. Line 93: Add 'Creates', 'Modifies'
 
-`for param_list in ('Parameters', 'Traits', 'Methods', 'Returns','Raises', 'Creates', 'Modifies'):`
+  `for param_list in ('Parameters', 'Traits', 'Methods', 'Returns','Raises', 'Creates', 'Modifies'):`
 
 * I have done the same modifications to the files in build\lib\numpydoc.
 
@@ -42,7 +42,7 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. cd parents folder of nansat folder
  1. Create ‘temp’ folder with rst files
 
-`sphinx-apidoc - F - - separate - o temp nansat`
+  `sphinx-apidoc - F - - separate - o temp nansat`
 
  1. Delete setup.py and sample_nansatBasemap.py in the temp folder
  1. Open nansat.rst file in the temp folder and delete ‘setup’ and ’sample_nansatBasemap’.

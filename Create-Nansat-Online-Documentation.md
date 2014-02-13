@@ -56,9 +56,9 @@ sphinx-apidoc - F - - separate - o temp nansat
  1. Open conf.py and change (blue) and add (red) parameters
 
  1. Modify layout.html (Line28) as:
-<pre><code>
+<pre>
 '<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>'
-</pre></code>
+</pre>
  1. Compile
 <pre><code>
 make html

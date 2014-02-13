@@ -14,7 +14,7 @@
  1. Line 295 : Add "'Creates','Modifies'"
  `if section in ('Parameters', 'Returns', 'Raises', 'Warns', 'Other Parameters', 'Attributes', 'Methods', 'Creates', 'Modifies'):`
  1. Line 397: Add "'Creates','Modifies'"
- `for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns','Creates','Modifies'):`
+   `for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns','Creates','Modifies'):`
 
 * Open docscrape_sphinx.py in numpydoc folder and modify
  1. Line 227 and 228: Add
@@ -49,17 +49,17 @@
  1. Modify all nansat class rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
  
  From :
-<pre><code>
-.. automodule:: nansat.mosaic
-:members:
- :undoc-members:
- :show-inheritance:
-</pre></code>
+  <pre><code>
+  .. automodule:: nansat.mosaic
+  :members:
+   :undoc-members:
+   :show-inheritance:
+  </pre></code>
  To:
-<pre><code>
-.. autoclass:: nansat.Mosaic
-
-</pre></code>
+  <pre><code>
+  .. autoclass:: nansat.Mosaic
+  
+  </pre></code>
 
  1. Open conf.py and change and add parameters
 <pre><code>

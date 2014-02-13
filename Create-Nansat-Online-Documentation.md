@@ -23,6 +23,7 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Line 227 and 228: Add
 
 `out += self._str_param_list('Creates')`
+
 `out += self._str_param_list('Modifies')`
 
 * Open traitsdoc.py in numpydoc folder and modiry

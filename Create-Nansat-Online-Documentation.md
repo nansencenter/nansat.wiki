@@ -126,6 +126,7 @@ html_show_sourcelink = True
 `NansatMap <nansat.nansatmap.html>`_
 `NansatShape <nansat.nansatshape.html>`_
 `Mosaic <nansat.mosaic.html>`_
+
 `Indices and tables`
 `==================`
 `* :ref:`genindex``

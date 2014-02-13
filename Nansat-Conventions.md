@@ -92,3 +92,9 @@ def some_function(start = 0, stop, step = 1):
     array([0, 1, 2])
 '''
 </code></pre>
+
+### Create Online Nansat documentation
+* Requirements
+ 1. Sphinx > http://sphinx-doc.org/
+ 1. numpy-doc (Sphinx extension) > https://github.com/numpy/numpydoc
+ 1. scipy-sphinx-theme > https://github.com/scipy/scipy-sphinx-theme

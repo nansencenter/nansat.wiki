@@ -49,4 +49,6 @@ sphinx-apidoc - F - - separate - o temp nansat
  1. Open nansat.rst file in the temp folder and delete ‘setup’ and ’sample_nansatBasemap’.
 
 **5. Create html for each class using scipy-sphinx-theme**
-
+ 1. Copy scipy-sphinx-theme in parents’ folder of nansat. (call ‘class‘ floder)
+ 1. Delete all rst files in the class folder and copy all rst files in the temp folder.
+ 1. Modify all nansat class rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:

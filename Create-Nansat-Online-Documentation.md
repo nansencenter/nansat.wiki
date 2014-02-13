@@ -96,51 +96,52 @@ html_show_sourcelink = False
  1. Delete all rst files in the method folder and copy all rst files in the temp folder.
  1. Modify all nansat module rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
 
-From:
-<pre><code>
-.. automodule:: nansat.mosaic
-:members:
- :undoc-members:
- :show-inheritance:
-</pre></code>
-To:
-<pre><code>
-.. automodule:: nansat.mosaic
-:members:
-</pre></code>
- 1. Modify nansat.rst
-From:
-<pre><code>
-.. automodule:: nansat
-:members:
- :undoc-members:
- :show-inheritance:
-</pre></code>
-To:
-<pre><code>
-.. automodule:: nansat
-:members:
-</pre></code>
+  From:
+  <pre><code>
+  .. automodule:: nansat.mosaic
+  :members:
+   :undoc-members:
+   :show-inheritance:
+  </pre></code>
+  To:
+  <pre><code>
+  .. automodule:: nansat.mosaic
+  :members:
+  </pre></code>
+ 
+  1. Modify nansat.rst
+  From:
+  <pre><code>
+  .. automodule:: nansat
+  :members:
+   :undoc-members:
+   :show-inheritance:
+  </pre></code>
+  To:
+  <pre><code>
+  .. automodule:: nansat
+  :members:
+  </pre></code>
 
  1. Open conf.py and change and add parameters
-<pre><code>
-project = u'Nansat'
-copyright = u'2013, Nansen Center'
-version = '0.1' 
-release = '0.1'
-autoclass_content = 'init'
-numpydoc_show_class_members = True
-html_theme_options = {
-    "edit_link": False,
-    "sidebar": None,
-    "scipy_org_logo": False,
-    'navigation_links': True,
-    "rootlinks": [],
-}
-html_use_modindex = True
-html_use_index = True
-html_show_sourcelink = True
-</pre></code>
+  <pre><code>
+  project = u'Nansat'
+  copyright = u'2013, Nansen Center'
+  version = '0.1' 
+  release = '0.1'
+  autoclass_content = 'init'
+  numpydoc_show_class_members = True
+  html_theme_options = {
+      "edit_link": False,
+      "sidebar": None,
+      "scipy_org_logo": False,
+      'navigation_links': True,
+      "rootlinks": [],
+  }
+  html_use_modindex = True
+  html_use_index = True
+  html_show_sourcelink = True
+  </pre></code>
  1. Modify layout.html (Line166) as:
 
   `src="{{ pathto('_static/img/nansat_logo.gif', 1) }}"`

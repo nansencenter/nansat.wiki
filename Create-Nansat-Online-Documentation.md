@@ -41,9 +41,9 @@ python setup.py install
 **4. Create rst files for each classes using sphinx-apidoc**
  1. cd parents folder of nansat folder
  1. Create ‘temp’ folder with rst files
-<pre><code>
-sphinx-apidoc - F - - separate - o temp nansat
-</pre></code>
+
+`sphinx-apidoc - F - - separate - o temp nansat`
+
  1. Delete setup.py and sample_nansatBasemap.py in the temp folder
  1. Open nansat.rst file in the temp folder and delete ‘setup’ and ’sample_nansatBasemap’.
 

@@ -52,3 +52,16 @@ sphinx-apidoc - F - - separate - o temp nansat
  1. Copy scipy-sphinx-theme in parents’ folder of nansat. (call ‘class‘ floder)
  1. Delete all rst files in the class folder and copy all rst files in the temp folder.
  1. Modify all nansat class rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
+
+ 1. Open conf.py and change (blue) and add (red) parameters
+
+ 1. Modify layout.html (Line28) as:
+<pre><code>
+<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>
+</pre></code>
+ 1. Compile
+<pre><code>
+make html
+</pre></code>
+ 1. You will find html files in _build/html
+

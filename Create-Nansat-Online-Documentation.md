@@ -6,7 +6,7 @@
 ### Procedure
  **1. Install sphinx**
 <pre><code>
->> pip Sphinx install
+pip Sphinx install
 </pre></code>
 
  **2. Add ”Modifies” and “Creates” to nampydoc default headers**

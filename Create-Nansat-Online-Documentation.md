@@ -51,7 +51,25 @@ for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns
  1. Delete all rst files in the class folder and copy all rst files in the temp folder.
  1. Modify all nansat class rst files in the class folder (e.g. nansat.domain.rst, nansat.figure.rst etc…) as:
 
- 1. Open conf.py and change (blue) and add (red) parameters
+ 1. Open conf.py and change and add parameters
+<pre><code>
+project = u'Nansat'
+copyright = u'2013, Nansen Center'
+version = '0.1' 
+release = '0.1'
+autoclass_content = 'class'
+numpydoc_show_class_members = False
+html_theme_options = {
+    "edit_link": False,
+    "sidebar": None,
+    "scipy_org_logo": False,
+    'navigation_links': False,
+    "rootlinks": [],
+}
+html_use_modindex = False
+html_use_index = False
+html_show_sourcelink = False
+</pre></code>
 
  1. Modify layout.html (Line28) as:
 

@@ -60,8 +60,8 @@ sphinx-apidoc - F - - separate - o temp nansat
 `<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
 
  1. Compile
-<pre><code>
-make html
-</pre></code>
+
+`make html`
+
  1. You will find html files in _build/html
 

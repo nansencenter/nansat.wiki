@@ -36,16 +36,18 @@
 # Additional mapper/format specific links and information...
 </code></pre>
 
- * Docstrings should be given in the Numpy style:
+ * Docstrings should be given in the Numpy style.
+ * Available headers are 'Parameters', 'Returns','Other parameters', 'Modifies', 'Crates', 'Raises', 'See also', 'Notes', 'References' and 'Examples'.
+ * Use '|' to start new line.
 <pre><code>
 def some_function(start = 0, stop, step = 1):
     '''Return evenly spaced values within a given interval.
     
-    Values are generated within the half-open interval ''[start, stop)''
-    (in other words, the interval including 'start' but excluding 'stop').
-    For integer arguments the function is equivalent to the Python built-in
-    'range <http://docs.python.org/lib/built-in-funcs.html>'_ function,
-    but returns a ndarray rather than a list.
+    | Values are generated within the half-open interval ''[start, stop)''
+      (in other words, the interval including 'start' but excluding 'stop').
+    | For integer arguments the function is equivalent to the Python built-in
+      'range <http://docs.python.org/lib/built-in-funcs.html>'_ function,
+      but returns a ndarray rather than a list.
     
     Parameters
     ----------

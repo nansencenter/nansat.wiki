@@ -16,3 +16,10 @@ pip Sphinx install
 <pre><code>
 if section in ('Parameters', 'Returns', 'Raises', 'Warns', 'Other Parameters', 'Attributes', 'Methods', 'Creates', 'Modifies'):
 </pre></code>
+ 1. Line 397: Add "'Creates','Modifies'"
+<pre><code>
+for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns','Creates','Modifies'):
+</pre></code>
+
+
+

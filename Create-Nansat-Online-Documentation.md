@@ -113,7 +113,7 @@ html_show_sourcelink = False
 
   `make html DIR=classes`
 
- 1. You will find html files in _build/html
+ 1. You will find html files in _build/html/classes
 
 **6. Create html for each method using scipy-sphinx-theme**
  1. Copy scipy-sphinx-theme in parents’ folder of nansat. (call ‘method‘ floder)

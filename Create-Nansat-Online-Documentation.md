@@ -5,17 +5,20 @@
 
 ### Procedure
 **1. Install sphinx**
-
+<pre><code>
 `pip Sphinx install`
-
+</pre></code>
 **2. Add ”Modifies” and “Creates” to nampydoc default headers**
 * Open docscrapy.py in numpydoc folder and modify
  1. Line 108 : Add "'Creates': [ ]," and " 'Modifies': [ ],"
  1. Line 295 : Add "'Creates','Modifies'"
+ <pre><code>
  `if section in ('Parameters', 'Returns', 'Raises', 'Warns', 'Other Parameters', 'Attributes', 'Methods', 'Creates', 'Modifies'):`
+ </pre></code>
  1. Line 397: Add "'Creates','Modifies'"
+   <pre><code>
    `for param_list in ('Parameters', 'Returns', 'Other Parameters', 'Raises', 'Warns','Creates','Modifies'):`
-
+   </pre></code>
 * Open docscrape_sphinx.py in numpydoc folder and modify
  1. Line 227 and 228: Add
   <pre><code>
@@ -23,23 +26,26 @@
     `out += self._str_param_list('Modifies')`
   </pre></code>
 * Open traitsdoc.py in numpydoc folder and modiry
- 1. Line 71-72 : Add "'Creates': [ ]," and "'Modifies': [ ],"
+ 1. Line 71-72 : Add 
+  <pre><code>
+  "'Creates': [ ]," and "'Modifies': [ ],"
+  </pre></code>
  1. Line 93: Add 'Creates', 'Modifies'
-
+  <pre><code>
   `for param_list in ('Parameters', 'Traits', 'Methods', 'Returns','Raises', 'Creates', 'Modifies'):`
-
+  </pre></code>
 * I have done the same modifications to the files in build\lib\numpydoc.
 
 **3. Install numpydoc**
-
+<pre><code>
 `python setup.py install`
-
+</pre></code>
 **4. Create rst files for each classes using sphinx-apidoc**
  1. cd parents folder of nansat folder
  1. Create ‘temp’ folder with rst files
-
+  <pre><code>
   `sphinx-apidoc - F - - separate - o temp nansat`
-
+  </pre></code>
  1. Delete setup.py and sample_nansatBasemap.py in the temp folder
  1. Open nansat.rst file in the temp folder and delete ‘setup’ and ’sample_nansatBasemap’.
 
@@ -84,9 +90,9 @@ html_show_sourcelink = False
  1. Modify _theme/scipy/layout.html 
 
   1. Line28:
-    
+    <pre><code>
     `<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
-
+    </pre></code>
   1. Line165-166:
     <pre><code>
     `<a href="{{ pathto('../index') }}">`
@@ -98,21 +104,21 @@ html_show_sourcelink = False
 
  1. Modify Makefile as:
   1. Line 50:
-
+    <pre><code>
     `-rm -rf $(BUILDDIR)/$(DIR)/*`
-  
+    </pre></code>
   1. Line 53:
-
+    <pre><code>
     `$(SPHINXBUILD) -b html $(ALLSPHINXOPTS) $(BUILDDIR)/html/$(DIR)`  
-
+    </pre></code>
   1. Line 55:
-
+    <pre><code>
     `@echo "Build finished. The HTML pages are in $(BUILDDIR)/html/$(DIR)."`
-
+    </pre></code>
  1. Compile
-
+  <pre><code>
   `make html DIR=classes`
-
+  </pre></code>
  1. You will find html files in _build/html/classes
 
 **6. Create html for each method using scipy-sphinx-theme**
@@ -171,9 +177,9 @@ html_show_sourcelink = False
   html_show_sourcelink = True
   </pre></code>
  1. Modify layout.html (Line166) as:
-
+  <pre><code>
   `src="{{ pathto('_static/img/nansat_logo.gif', 1) }}"`
-
+  </pre></code>
  1. Put nansat_logo.gif in _build/html/_static/img folder
 
  1. Modify index.rst as:
@@ -214,9 +220,9 @@ html_show_sourcelink = False
   </pre></code>
 
  1. Compile
-
+  <pre><code>
   `make html`
-
+  </pre></code>
  1. You will find html files in _build/html
 
  1. Copy ‘ classes’ folder in class/_build/html  into method/ _build/html

@@ -131,6 +131,8 @@ html_show_sourcelink = False
   <pre><code>
   .. automodule:: nansat.mosaic
   :members:
+  :no-undoc-members:
+  :inherited-members:
   </pre></code>
  
  1. Modify nansat.rst
@@ -145,6 +147,8 @@ html_show_sourcelink = False
   <pre><code>
   .. automodule:: nansat
   :members:
+  :no-undoc-members:
+  :inherited-members:
   </pre></code>
 
  1. Open conf.py and change and add parameters

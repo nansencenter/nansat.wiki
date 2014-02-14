@@ -98,12 +98,15 @@ html_show_sourcelink = False
 
  1. Modify Makefile as:
   1. Line 50:
+
     `-rm -rf $(BUILDDIR)/$(DIR)/*`
   
   1. Line 53:
+
     `$(SPHINXBUILD) -b html $(ALLSPHINXOPTS) $(BUILDDIR)/html/$(DIR)`  
 
   1. Line 55:
+
     `@echo "Build finished. The HTML pages are in $(BUILDDIR)/html/$(DIR)."`
 
  1. Compile
@@ -212,7 +215,7 @@ html_show_sourcelink = False
 
  1. You will find html files in _build/html
 
- 1. Create ‘classes’ folder in _build/html and copy all files in class/ _build/html
+ 1. Copy ‘ classes’ folder in class/_build/html  into method/ _build/html
 
 
 

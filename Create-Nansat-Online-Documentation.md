@@ -72,7 +72,7 @@ numpydoc_show_class_members = False
 html_theme_options = {
     "edit_link": False,
     "sidebar": None,
-    "scipy_org_logo": False,
+    "scipy_org_logo": True,
     'navigation_links': False,
     "rootlinks": [],
 }
@@ -81,10 +81,20 @@ html_use_index = False
 html_show_sourcelink = False
 </pre></code>
 
- 1. Modify layout.html (Line28) as:
+ 1. Modify _theme/scipy/layout.html 
 
-  `<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
+  1. Line28:
+    
+    `<a href="../{{ pathto(master_doc) }}">{{ shorttitle|e }}</a>`
 
+  1. Line165-166:
+    <pre><code>
+    `<a href="{{ pathto('../index') }}">`
+    `<img style="border: 0;" alt="SciPy" src="{{ pathto('_static/img/nansat_logo.gif', 1) }}"></a>`
+    </pre></code>
+      
+ 1. Put nansat_logo.gif in _build/html/_static/img folder
+ 
  1. Compile
 
   `make html`

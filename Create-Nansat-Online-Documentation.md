@@ -95,9 +95,20 @@ html_show_sourcelink = False
       
  1. Put nansat_logo.gif in _build/html/_static/img folder
  
+
+ 1. Modify Makefile as:
+  1. Line 50:
+    `-rm -rf $(BUILDDIR)/$(DIR)/*`
+  
+  1. Line 53:
+    `$(SPHINXBUILD) -b html $(ALLSPHINXOPTS) $(BUILDDIR)/html/$(DIR)`  
+
+  1. Line 55:
+    `@echo "Build finished. The HTML pages are in $(BUILDDIR)/html/$(DIR)."`
+
  1. Compile
 
-  `make html`
+  `make html DIR=classes`
 
  1. You will find html files in _build/html
 

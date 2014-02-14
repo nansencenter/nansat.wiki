@@ -7,7 +7,6 @@
 **1. Install sphinx**
 
 `pip Sphinx install`
-
 **2. Add ”Modifies” and “Creates” to nampydoc default headers**
 * Open docscrapy.py in numpydoc folder and modify
  1. Line 108 : Add "'Creates': [ ]," and " 'Modifies': [ ],"

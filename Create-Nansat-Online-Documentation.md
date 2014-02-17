@@ -227,8 +227,8 @@ html_show_sourcelink = False
 
  1. Copy ‘ classes’ folder in class/_build/html  into method/ _build/html
 
-
-1. Add GoogleAnalytics code to the end of the fron page and page of every method:
+ 1. Add GoogleAnalytics code to the end of the fron page and page of every method:
+```
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -239,3 +239,4 @@ html_show_sourcelink = False
   ga('send', 'pageview');
 
 </script>
+```

@@ -228,4 +228,14 @@ html_show_sourcelink = False
  1. Copy ‘ classes’ folder in class/_build/html  into method/ _build/html
 
 
+1. Add GoogleAnalytics code to the end of the fron page and page of every method:
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
 
+  ga('create', 'UA-43252602-1', 'nansencenter.github.io');
+  ga('send', 'pageview');
+
+</script>

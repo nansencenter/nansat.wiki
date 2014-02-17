@@ -120,6 +120,10 @@ html_show_sourcelink = False
    
     Create '_templates' folder under 'method' folder and add layout.html as:
     ```
+    {% extends "!layout.html" %}
+
+    {% block footer %}
+    {{ super() }}
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
       (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -130,6 +134,7 @@ html_show_sourcelink = False
       ga('send', 'pageview');
 
     </script>
+    {% endblock %}
     ```
 
  1. Compile
@@ -240,6 +245,10 @@ html_show_sourcelink = False
    
     Create '_templates' folder under 'method' folder and add layout.html as:
     ```
+    {% extends "!layout.html" %}
+
+    {% block footer %}
+    {{ super() }}
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
       (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -250,6 +259,7 @@ html_show_sourcelink = False
       ga('send', 'pageview');
 
     </script>
+    {% endblock %}
     ```
 
  1. Compile

@@ -80,7 +80,7 @@ html_theme_options = {
     "sidebar": None,
     "scipy_org_logo": True,
     'navigation_links': False,
-    "rootlinks": [],
+    "rootlinks": [("https://github.com/nansencenter/nansat/", "GitHub")],
 }
 html_use_modindex = False
 html_use_index = False
@@ -192,7 +192,7 @@ html_show_sourcelink = False
       "sidebar": None,
       "scipy_org_logo": False,
       'navigation_links': True,
-      "rootlinks": [],
+      "rootlinks": [("https://github.com/nansencenter/nansat/", "GitHub")],
   }
   html_use_modindex = True
   html_use_index = True

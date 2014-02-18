@@ -12,14 +12,14 @@
 * Install numpy-doc
 
 **3. Create html for each class using scipy-sphinx-theme**
-* Copy scipy-sphinx-theme to the parents' folder of nansat folder.
+* Copy scipy-sphinx-theme to the same level as nansat folder.
 * Rename the folder as 'class'
 * Replace and add all files in documentation/sphinx-scipy-theme/class (branch60).
 * Compile as:
   `make html DIR=classes`
 
 **4. Create html for each method using scipy-sphinx-theme**
-* Copy scipy-sphinx-theme to the parents' folder of nansat folder.
+* Copy scipy-sphinx-theme to the same level as nansat folder.
 * Rename the folder as 'method'
 * Replace and add all files in documentation/sphinx-scipy-theme/method (branch60).
 * Compile as:

@@ -1,9 +1,8 @@
-### Requirement
+#### Requirements
  1. Sphinx : http://sphinx-doc.org/
  1. numpy-doc (Sphinx extension for Nansat) : https://github.com/nansencenter/numpydoc
  1. scipy-sphinx-theme (for Nansat): https://github.com/nansencenter/scipy-sphinx-theme
 
-### Procedure (if it is the first time...)
 #### 1. Install sphinx
 
 #### 2. Download and install numpy-doc

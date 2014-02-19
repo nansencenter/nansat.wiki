@@ -10,7 +10,8 @@
 * Use version for Nansat ```cd numpydoc; git checkout nansat```
 * Install: ```sudo python setup.py install```
 
-#### 3. Switch to the master branch of nansat ```cd ~/nansat; git checkout master```
+#### 3. Switch to the master branch of nansat
+* ```cd ~/nansat; git checkout master```
 
 #### 4. Create html for each method using scipy-sphinx-theme
 * Download scipy-sphinx-theme for Nansat: ```cd ~/; git clone git@github.com:nansencenter/scipy-sphinx-theme.git```
@@ -26,8 +27,8 @@
 #### 6. Deploy generated HTML online
 * Switch to gh-pages branch of Nansat: ```cd ~/nansat; git checkout gh-pages```
 * Copy generated HTML here: ```cp ~/scipy-sphinx-theme/_build/html/* ./ -r```
-* Commit changes: ```git commit -am regenerating API-reference for Nansat 0.5'
-* Push new HTML to github: git push origin gh-pages```
+* Commit changes: ```git commit -am regenerating API-reference for Nansat 0.5```
+* Push new HTML to github: ```git push origin gh-pages```
 
 If you modify numpydoc and scipy-sphinx-theme by yourself, see: 
 https://github.com/nansencenter/nansat/wiki/Setting-Numpydoc-and-scipy-sphinx-theme-to-create-Nansat-Online-Documentation

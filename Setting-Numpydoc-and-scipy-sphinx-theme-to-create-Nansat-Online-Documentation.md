@@ -6,8 +6,15 @@
 ### Procedure
 **1. Install sphinx**
 <pre><code>
+`easy_install -U Sphinx`
+</pre></code>
+
+or 
+
+<pre><code>
 `pip Sphinx install`
 </pre></code>
+
 **2. Add ”Modifies” and “Creates” to nampydoc default headers**
 * Open docscrapy.py in numpydoc folder and modify
  1. Line 108 : Add "'Creates': [ ]," and " 'Modifies': [ ],"

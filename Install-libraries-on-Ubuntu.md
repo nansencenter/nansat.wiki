@@ -1,3 +1,45 @@
+There are two options to install 3rd party libraries for Nansat
+==== 1. The easy way
+Install and use the Python distribution [Anaconda](https://store.continuum.io/cshop/anaconda/):
+
+Here is an example for a 64-bit machine:
+<pre><code>
+# download the minimal anaconda distribution
+wget http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh -O miniconda.sh
+
+# make the installer executable
+chmod +x miniconda.sh
+
+# run the installer and let it install miniconda into your home directory
+./miniconda.sh -b -p $HOME/miniconda
+
+# set the path to contain miniconda executables first
+# you should add this line in the end of your .bashrc file if you want
+# miniconda to work next time you open terminal
+export PATH=$HOME/miniconda/bin:$PATH
+
+# update the anaconda distro
+# 'conda' is the command to manipulate with the distro
+conda update --yes conda
+
+# install the required packages into $HOME/miniconda/lib/python2.7/site-packages
+# in addition that will install all the requirements
+conda install --yes ipython setuptools numpy scipy gdal pillow basemap nose
+
+# install GDAL data files from jjhelmus repo (not included by default in anaconda.gdal)
+conda install -c jjhelmus gdal-data
+
+# add path to the gdal data (add that to your .bashrc)
+export GDAL_DATA=$HOME/miniconda/share/gdal
+
+# install proj4 library from rsignell repo (not included in the anaconda repo by default)
+conda install -c rsignell proj4
+</code></pre>
+
+OK, that should install everything. Proceed to [installation of Nansat](https://github.com/nansencenter/nansat/wiki/Install-nansat)
+
+==== 2. Way for linux geeks
+If you have your python already installed and use it a lot then you can create a system wide installation of all requirements as described below. 
 <pre><code>
 sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable
 sudo apt-get install gdal-bin

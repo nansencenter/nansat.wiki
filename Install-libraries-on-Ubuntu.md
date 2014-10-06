@@ -1,5 +1,5 @@
 There are two options to install 3rd party libraries for Nansat
-==== 1. The easy way
+#### 1. The easy way
 Install and use the Python distribution [Anaconda](https://store.continuum.io/cshop/anaconda/):
 
 Here is an example for a 64-bit machine:
@@ -38,7 +38,7 @@ conda install -c rsignell proj4
 
 OK, that should install everything. Proceed to [installation of Nansat](https://github.com/nansencenter/nansat/wiki/Install-nansat)
 
-==== 2. Way for linux geeks
+#### 2. The way for geeks
 If you have your python already installed and use it a lot then you can create a system wide installation of all requirements as described below. 
 <pre><code>
 sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable

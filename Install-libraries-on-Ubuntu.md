@@ -10,29 +10,34 @@ wget http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh -O mini
 # make the installer executable
 chmod +x miniconda.sh
 
-# run the installer and let it install miniconda into your home directory
+# run the installer and let it install miniconda
+# into your home directory
 ./miniconda.sh -b -p $HOME/miniconda
 
 # set the path to contain miniconda executables first
-# you should add this line in the end of your .bashrc file if you want
-# miniconda to work next time you open terminal
+# add this line in the end of your .bashrc
+# to make the miniconda work next time
 export PATH=$HOME/miniconda/bin:$PATH
 
 # update the anaconda distro
 # 'conda' is the command to manipulate with the distro
 conda update --yes conda
 
-# install the required packages into $HOME/miniconda/lib/python2.7/site-packages
+# install the required packages into
+# $HOME/miniconda/lib/python2.7/site-packages
 # in addition that will install all the requirements
 conda install --yes ipython setuptools numpy scipy gdal pillow basemap nose
 
-# install GDAL data files from jjhelmus repo (not included by default in anaconda.gdal)
+# install GDAL data files from jjhelmus repo
+# which is not included by default in anaconda.gdal
+# https://groups.google.com/a/continuum.io/forum/#!topic/anaconda/608MwtlekKk
 conda install -c jjhelmus gdal-data
 
 # add path to the gdal data (add that to your .bashrc)
 export GDAL_DATA=$HOME/miniconda/share/gdal
 
-# install proj4 library from rsignell repo (not included in the anaconda repo by default)
+# install proj4 library from rsignell repo
+# not included in the anaconda repo by default
 conda install -c rsignell proj4
 </code></pre>
 

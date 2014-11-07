@@ -59,3 +59,15 @@ At any time needed or desired, the raster bands (or metadata) may be extracted a
 1. Call VRT-class constructor. That will create VRT-opbject with empty GDAL Dataset with no bands but the georefernce will be copied from the input Dataset
 1. Create list {{{metaDict}}} with mapping between GDAL Rasetr Bands in the input Dataset and WKV. Each band in the list is a dictionary with 'src' and 'dst' keys pointing to dictionaries describing source band (in the input Dataset) and destination band (in the to-be-generated VRT file). Description of 'src' and 'dst' see below.
 1. Call the function VRT._create_bands() which loops through the {{{metaDict}}} items and calls the VRT._create_band() method for actually adding bands with all metadata to the GDAL Dataset of the VRT-object
+
+### Where to put new mappers?
+If you have a new mapper but you are not sure if your mapper is good enough for sharing yet or if you would like to keep it close (not a fair approach ;) ) you can create your own package to keep you 'mapper_fancy_name.py' file. In order to make these mappers visible to Nansat you should make the so called [[http://chimera.labs.oreilly.com/books/1230000000393/ch10.html#_solution_169 | 'namespace package']] the following way:
+1. Create a directory called ```nansat_mappers``` within a directory belonging to $PYTHONPATH (e.g. you home)
+1. Inside ```nansat_mappers``` create file ```__init__.py``` which contains only the following lines:
+```
+# __init__.py
+from pkgutil import extend_path
+__path__ = extend_path(__path__, __name__)
+```
+1. Add your files with mappers (which should start with ```mapper_``` and end with ```.py```) to the ```nansat_mappers```. 
+1. Reload your shell and start Python, now it should find you mapper. Remember, that user defined mappers have higher priority than standard mappers.

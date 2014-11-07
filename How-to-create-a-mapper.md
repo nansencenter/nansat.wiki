@@ -61,7 +61,7 @@ At any time needed or desired, the raster bands (or metadata) may be extracted a
 1. Call the function VRT._create_bands() which loops through the {{{metaDict}}} items and calls the VRT._create_band() method for actually adding bands with all metadata to the GDAL Dataset of the VRT-object
 
 ### Where to put new mappers?
-If you have a new mapper but you are not sure if your mapper is good enough for sharing yet or if you would like to keep it close (not a fair approach ;) ) you can create your own package to keep you 'mapper_fancy_name.py' file. In order to make these mappers visible to Nansat you should make the so called [[http://chimera.labs.oreilly.com/books/1230000000393/ch10.html#_solution_169 | 'namespace package']] the following way:
+If you have a new mapper but you are not sure if your mapper is good enough for sharing yet or if you would like to keep it close (not a fair approach ;) ) you can create your own package to keep you 'mapper_fancy_name.py' file. In order to make these mappers visible to Nansat you should make the so called [[http://chimera.labs.oreilly.com/books/1230000000393/ch10.html#_solution_169| namespace package]] the following way:
 1. Create a directory called ```nansat_mappers``` within a directory belonging to $PYTHONPATH (e.g. you home)
 1. Inside ```nansat_mappers``` create file ```__init__.py``` which contains only the following lines:
 ```

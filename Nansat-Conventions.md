@@ -93,3 +93,11 @@ def some_function(start = 0, stop, step = 1):
 '''
 </code></pre>
 
+### Auto-Tests
+''Software without automatic tests has bug by design''
+
+* Every new function must accompanied with a test suite;
+* Tests should be both positive (testing that the function work as expected) and negative (testing that the function doesn't work in unforseen conditions);
+* Tests for Nansat, Domain, etc should be added to nansat/tests/test_module_name.py file;
+* Tests should be added as methods for classes inheriting from unittest.TestCase (e.g. DomainTest);
+* Tests sharing similar set-up may inherit from the same class which has setUp method;

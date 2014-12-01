@@ -71,3 +71,11 @@ __path__ = extend_path(__path__, __name__)
 ```
 1. Add your files with mappers (which should start with ```mapper_``` and end with ```.py```) to the ```nansat_mappers```. 
 1. Reload your shell and start Python, now it should find you mapper. Remember, that user defined mappers have higher priority than standard mappers.
+
+### How to add tests for the mappers?
+If you have developed a new mapper, make sure it work for and only for your data. We use automatic unittests for that purpose:
+https://github.com/nansencenter/nansat/blob/master/mapper_tests/test_mappers.py
+If you want your test data to be available to everyone put it on FTP (or send it to NERSC and ask anton.korosov@nersc.no or morten.hansen@nersc.no to put it on our FTP). And add the following line to the method ```DataForTestingMappers.download_all_test_data``` inside 
+https://github.com/nansencenter/nansat/blob/master/mapper_tests/mapper_test_archive.py:
+```self.download_test_file('ftp://address.of/your.file', 'your_mapper_name')```
+

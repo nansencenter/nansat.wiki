@@ -102,7 +102,8 @@ n.export(oFileName + '.nc')
 # 1. draw transect interactively
 # 2. plot the values
 values, lonlat, pixlinCoord =n.get_transect()
-plt.plot(lonlat[0], values[0], '.-');plt.show()
+plt.plot(lonlat['shape0']['longitude'], values['1:L_645']['shape0'], '.-')
+plt.show()
 </code></pre>
 
 ![Draw transect](http://nansencenter.github.io/nansat/images/transect_imshow.png)

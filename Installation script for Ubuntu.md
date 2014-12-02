@@ -9,7 +9,7 @@ timestamp() {
 
 timestamp "Starting installation"
 
-##Promt the user to ask for these
+##Change these if you want another branch or install location
 BRANCH="develop"
 BASE_DIR="/opt/nansat"
 sudo mkdir $BASE_DIR

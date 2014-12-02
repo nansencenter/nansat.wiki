@@ -1,5 +1,5 @@
 There are two options to install 3rd party libraries for Nansat
-#### 1. The easy way``
+#### 1. The easy way
 Use the script at [Installation script for Ubuntu](https://github.com/nansencenter/nansat/wiki/Installation-script-for-Ubuntu) and run it with root access. 
 
 #### 2. The anaconda way - not updated for latest version

@@ -1,7 +1,6 @@
 ```
 #!/bin/bash
 
-# Consider puppet, chef, vagrant or ansible?
 timestamp() {
   TIME="$(date +"%T")"
   echo "${TIME}:$1"

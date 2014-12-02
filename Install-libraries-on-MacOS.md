@@ -4,6 +4,8 @@
 
 ### 1. Instal several libraries using homebrew 
 
+Find home-brew at http://brew.sh
+
 This link describes how to install scientific python: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
 <pre>

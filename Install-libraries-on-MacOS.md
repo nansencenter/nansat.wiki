@@ -14,8 +14,10 @@ brew install gdal --complete
 brew install geos
 </pre>
 
-To install Basemap, download basemap from http://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/. Then:
+To install Basemap, download the latest basemap from http://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/. Then:
 <pre>
+$ tar zxvf <downloads-dir>/basemap-1.0.7.tar.gz
+$ cd basemap-1.0.7
 $ export GEOS_DIR=/usr/local/Cellar/geos/3.3.8/ or whatever location it was installed in
 $ python setup.py build
 $ python setup.py install

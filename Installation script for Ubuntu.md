@@ -16,12 +16,6 @@ BASE_DIR="/opt/nansat"
 sudo mkdir $BASE_DIR
 sudo chmod a+w $BASE_DIR
 
-echo Setting up ssh access on port 22
-sudo apt-get install openssh-server -y
-sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.original
-sudo sed -i 's/Port\ 22/Port\ 22/g' /etc/ssh/sshd_config
-sudo service ssh restart
-
 timestamp "Setting up pip"
 sudo apt-get install python-pip -y
 sudo pip install pip --upgrade

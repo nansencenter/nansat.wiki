@@ -8,12 +8,8 @@ Find homebrew at http://brew.sh
 
 This link describes how to install scientific python: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
+Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
-brew install python
-brew install gfortran
-brew install freetype (not sure if needed)
-brew install pyqt (not sure if needed)
-brew install zmq (not sure if needed)
 brew install gdal --complete
 brew install geos
 </pre>

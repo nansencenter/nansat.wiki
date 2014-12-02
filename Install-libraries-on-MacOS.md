@@ -11,7 +11,6 @@ This link describes how to install scientific python: http://www.lowindata.com/2
 Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
 brew install gdal --complete
-brew install geos
 </pre>
 
 To install Basemap, download the latest basemap from http://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/. Then:

@@ -18,4 +18,4 @@ To add land- or water-masks to your figures, you will need to use the watermask(
 
 ## Stay updated
 
-Keep an eye on the [releases](https://github.com/nansencenter/nansat/releases) or join the [mailing list](https://groups.google.com/forum/#!forum/nansat-dev)
+Keep an eye on the [releases](https://github.com/nansencenter/nansat/releases) or join the [mailing list](https://groups.google.com/forum/#!forum/nansat-dev).

@@ -7,7 +7,7 @@ These are external packages which you will need to install before installing Nan
 * [Python Imaging Library (PIL)](http://www.pythonware.com/products/pil/)
 * [GDAL](http://www.gdal.org)
 
-The most tricky part is to install GDAL. One can find pre-build binaries avaialble for different platforms, however we recommend to download source and build GDAL on your computer. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints) and we also share our experience in building and installation of GDAL and other libraries on the following platforms:
+The most tricky part is to install GDAL. One can find pre-built binaries available for different platforms. However, we recommend to download the source and build GDAL on your computer. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints) and we also share our experience in building and installation of GDAL and other libraries on the following platforms:
 
   * [Ubuntu](Install-libraries-on-Ubuntu)
   * [wiki:Nansat/Install/Linux/CentOS6 CentOS6]

@@ -1,3 +1,5 @@
+Note that example scripts also exist under the cookbook folder.
+
 <pre><code>
 # Open an input satellite image with Nansat 
 n = Nansat(iFileName)

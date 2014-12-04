@@ -1,12 +1,17 @@
-### Linux / Mac:
+### Get Nansat code and dependencies
+* [Install the requirements](https://github.com/nansencenter/nansat/wiki/Required-libs)
+* [Download](https://github.com/nansencenter/nansat/wiki/Download) the code
 
-* [Download](wiki/Download) the code into directory nansat
-* Add path to the directory which contains nansat and to nansat/mappers to environment variable PYTHONPATH (E.g. if you placed nansat in your home dir add: ```PYTHONPATH=PYTHONPATH:/home/user:/home/user/nansat/mappers```)
-* Add path to nansat/pixelfunctions to environment variable GDAL_DRIVER_PATH (E.g. ```GDAL_DRIVER_PATH=/home/user/nansat/pixelfunctions```)
-* Run ```make``` inside nansat/pixelfunctions
-* For using Nansat.watermask() download the prepared MODIS 250M watermask product from our server and add path to the directory with these data to environment variable MOD44WPATH (e.g. ```MOD44WPATH=/Data/sat/auxdata/mod44w```). Data with watermask can be downloaded from here: ftp://ftp.nersc.no/pub/nansat/MOD44W.tgz
+## Install Nansat
+### For regular users
+```
+python setup.py install
+```
 
-### Windows:
+### For developers (working directly with the source)
+```
+python setup.py build_ext --inplace
+```
+### Masking land/water in figures
 
-* Copy gdal_i.lib in nansat/pixelfunctions
-* Run ```nmake -f MakefileWin``` inside nansat/pixelfunctions
+To add land- or water-masks to your figures, you will need to use the watermask() method in the main Nansat class. Download the prepared MODIS 250M water-mask product from our server and add the path to the directory with this data to an environment variable named MOD44WPATH (e.g. ```MOD44WPATH=/Data/sat/auxdata/mod44w```). The water-mask can be downloaded from here: ftp://ftp.nersc.no/pub/nansat/MOD44W.tgz

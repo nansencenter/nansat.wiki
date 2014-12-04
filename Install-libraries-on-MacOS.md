@@ -16,4 +16,8 @@ $ python setup.py build
 $ python setup.py install
 </pre>
 
-Finally, use pip to install any extra python packages needed. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
+Finally, use pip to install pygdal
+<pre>
+pip install pygdal
+</pre>
+and any extra python packages needed. See the above link for tips. We strongly recommend to use virtual environments if you're developing!

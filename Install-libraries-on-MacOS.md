@@ -7,6 +7,12 @@ Follow the instructions under the Quickstart chapter, and afterwards add:
 brew install gdal --complete
 </pre>
 
+Check your brew stuff
+<pre>
+brew doctor
+</pre>
+and read the given instructions.
+
 To install Basemap, download the latest basemap from http://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/. Then:
 <pre>
 $ tar zxvf <downloads-dir>/basemap-1.0.7.tar.gz

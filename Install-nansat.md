@@ -15,3 +15,7 @@ python setup.py build_ext --inplace
 ### Masking land/water in figures
 
 To add land- or water-masks to your figures, you will need to use the watermask() method in the main Nansat class. Download the prepared MODIS 250M water-mask product from our server and add the path to the directory with this data to an environment variable named MOD44WPATH (e.g. ```MOD44WPATH=/Data/sat/auxdata/mod44w```). The water-mask can be downloaded from here: ftp://ftp.nersc.no/pub/nansat/MOD44W.tgz
+
+## Stay updated
+
+Keep an eye on the [releases](https://github.com/nansencenter/nansat/releases) or join the [mailing list](https://groups.google.com/forum/#!forum/nansat-dev)

@@ -1,5 +1,5 @@
 ### Latest stable version:
- * [Download ZIP](https://github.com/nansencenter/nansat/releases)
+ * [Release download](https://github.com/nansencenter/nansat/releases)
 
 ### Version under development:
  * [Download ZIP](https://github.com/nansencenter/nansat/archive/develop.zip)

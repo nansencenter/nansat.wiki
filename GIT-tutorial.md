@@ -1,5 +1,5 @@
-Typical workflow:
-<pre><code>
+#### Typical workflow:
+```
 # get the copy of the repository into dir nansat
 git clone https://github.com/nansencenter/nansat.git nansat
 # a few days later, refresh your local repo (to include any upstream changes now on github)
@@ -30,7 +30,37 @@ git merge issue22-vrt-bug --no-ff
 git push
 # but if you wish to create a new branch that does not yet exist (so as not to disturb the current branch), use instead
 git push -u origin issue_number
-</code></pre>
-
+```
 ![GIT tutorial](http://nansencenter.github.io/nansat/images/git_tutor.png)
-### More about git [here](http://git-scm.com/documentation)
+
+#### Release!
+```
+# go to the master branch
+git checkout master
+# merge the develop branch into master
+git merge develop
+# add tags (force  is needed to replace the same tags, move it up)
+git tag -a v0.7 -m 'stable version 0.7' --force
+git push -f --tags
+```
+
+#### Severe bug fix in the master
+```
+# make a branch from MASTER
+git checkout master
+git branch issueNNN-severe-bug
+git checkout issueNNN-severe-bug
+# fix the bug and add a test
+# merge the branch into master
+git checkout master
+git merge issueNNN-severe-bug --no-ff
+# update setup.py to point to new release
+# add tags
+git tag -a v0.7.1 -m 'stable version 0.7.1' --force
+git push -f --tags
+# don't forget to merge into develop
+git checkout develop
+git merge master
+# don't forget to update setup.py to point to new release 0.8dev
+```
+#### More about git [here](http://git-scm.com/documentation)

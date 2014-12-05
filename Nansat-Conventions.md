@@ -17,6 +17,7 @@
  * when a variable points to a string with name it should contain 'name' or 'Name'. Use 'fileName' or '!FileName' for filenames.   (Though 'filename' as input to GDAL may actually also be a URL)
  * when a variable points to a GDALDriver it should contain 'driver' or 'Driver'
  * each band shall have a metadata variable 'time' which is a Python Datetime object. It is the responsibility of the mappers to add this.
+ * never ever use {} as default value for a parameter to the function or class attribute!
  * band numbers should be called 'bandNo' or e.g. 'dstBandNo' when prefixed
  * GDAL bands should be called 'band' or e.g. 'dstBand'  when prefixed (GDAL is actually in-consequent here: gdal.Dataset.!GetRasterBand returns a 'Band'-object; hence 'Band' is the name of the class and the Python datatype)
  * Reasons to create a private method are: this piece of code is executed several time OR this piece of code is logically separate and large and for transparancy it should be moved away. Otherwise private methods are not needed and the code should be included into the calling function and comments about the operation should be added.

@@ -75,12 +75,14 @@ unzip $BRANCH.zip
 
 timestamp "Installing sip"
 cd sip-4.16.4/
-##Requires to enter "yes" to accept license at some stage
 python configure.py
 make
 sudo make install
+
 timestamp "Installing PyQt"
 cd ../PyQt-x11-gpl-4.11.2/
+##Remove need for user input in the middle of the script - TODO: move this to start of script.
+sudo sed -i 's/resp = sys.stdin.readline()/resp = "yes"/g' configure-ng.py
 python configure-ng.py
 make
 make install

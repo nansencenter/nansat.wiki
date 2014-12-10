@@ -7,6 +7,7 @@ Follow the instructions under the Quickstart chapter, and afterwards add:
 brew tap homebrew/versions
 brew install hdf4 --disable-netcdf --disable-fortran
 brew install netcdf
+brew link --overwrite netcdf
 brew install gdal --complete --enable-unsupported --with-hdf4
 </pre>
 
@@ -25,8 +26,18 @@ $ python setup.py build
 $ python setup.py install
 </pre>
 
-Finally, use pip to install pygdal
+Finally, use pip to install netCDF4
 <pre>
-pip install pygdal
+pip install netCDF4
 </pre>
 and any extra python packages needed. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
+
+### Add hdf4 support to existing installation
+
+<pre>
+brew uninstall netcdf
+brew uninstall gdal
+brew install hdf4 --disable-netcdf --disable-fortran
+brew install gdal --enable-unsupported --with-hdf4 --complete
+brew link --overwrite netcdf
+</pre>

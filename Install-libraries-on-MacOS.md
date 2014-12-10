@@ -1,3 +1,9 @@
+### Complete installation of all dependencies
+
+
+
+### Using Homebrew (without hdf4, won't work for e.g. MODIS)
+
 Find homebrew at http://brew.sh
 
 This link describes how to install scientific python: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/ (Python 2.7 is the right one for Nansat)
@@ -28,8 +34,3 @@ pip install netCDF4
 </pre>
 plus any extra python packages. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
 
-### hdf4 support
-To open, e.g., MODIS images with Nansat you'll need hdf4, which is not easily installed with homebrew (if you find a way to get all the tests working, please tell us).
-
-
-This should provide all the dependencies required by Nansat.

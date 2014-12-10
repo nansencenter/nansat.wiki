@@ -12,7 +12,11 @@ This link describes how to install scientific python: http://www.lowindata.com/2
 
 Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
-brew install gdal --complete
+brew tap homebrew/versions
+brew install hdf4 --disable-netcdf --disable-fortran
+brew install netcdf
+brew link --overwrite netcdf
+brew install gdal --complete --enable-unsupported --with-hdf4
 </pre>
 
 Check your brew stuff
@@ -30,9 +34,18 @@ $ python setup.py build
 $ python setup.py install
 </pre>
 
-Finally, use pip to install netCDF4 if it is needed:
+Finally, use pip to install netCDF4
 <pre>
 pip install netCDF4
 </pre>
 plus any extra python packages. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
 
+### Add hdf4 support to existing installation
+
+<pre>
+brew uninstall netcdf
+brew uninstall gdal
+brew install hdf4 --disable-netcdf --disable-fortran
+brew install gdal --enable-unsupported --with-hdf4 --complete
+brew link --overwrite netcdf
+</pre>

@@ -4,10 +4,7 @@ This link describes how to install scientific python: http://www.lowindata.com/2
 
 Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
-brew tap homebrew/versions
-brew install hdf4 --disable-netcdf --disable-fortran
-brew install netcdf
-brew install gdal --complete --enable-unsupported --with-hdf4
+brew install gdal --complete
 </pre>
 
 Check your brew stuff
@@ -25,8 +22,14 @@ $ python setup.py build
 $ python setup.py install
 </pre>
 
-Finally, use pip to install pygdal
+Finally, use pip to install netCDF4 if it is needed:
 <pre>
-pip install pygdal
+pip install netCDF4
 </pre>
-and any extra python packages needed. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
+plus any extra python packages. See the above link for tips. We strongly recommend to use virtual environments if you're developing!
+
+### hdf4 support
+To open, e.g., MODIS images with Nansat you'll need hdf4, which is not easily installed with homebrew (if you find a way to get all the tests working, please tell us).
+
+
+This should provide all the dependencies required by Nansat.

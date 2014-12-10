@@ -1,11 +1,3 @@
-### Complete installation of all dependencies
-
-
-
-### Using Homebrew 
-
-**This is without support for hdf4 and Nansat won't work for, e.g., MODIS**. However, if you know a way to get it working with Homebrew -- please tell us!
-
 Find homebrew at http://brew.sh
 
 This link describes how to install scientific python: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/ (Python 2.7 is the right one for Nansat)

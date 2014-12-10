@@ -2,7 +2,9 @@
 
 
 
-### Using Homebrew (without hdf4, won't work for e.g. MODIS)
+### Using Homebrew 
+
+**This is without support for hdf4 and won't work for, e.g., MODIS**. However, if you know a way to get it working with Homebrew -- please tell us!
 
 Find homebrew at http://brew.sh
 

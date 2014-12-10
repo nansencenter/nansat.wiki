@@ -46,6 +46,7 @@ plus any extra python packages. See the above link for tips. We strongly recomme
 brew uninstall netcdf
 brew uninstall gdal
 brew install hdf4 --disable-netcdf --disable-fortran
-brew install gdal --enable-unsupported --with-hdf4 --complete
+brew install netcdf
 brew link --overwrite netcdf
+brew install gdal --enable-unsupported --with-hdf4 --complete
 </pre>

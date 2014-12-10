@@ -4,14 +4,17 @@ This link describes how to install scientific python: http://www.lowindata.com/2
 
 Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
-brew install gdal --complete
+brew tap homebrew/versions
+brew install hdf4 --disable-netcdf --disable-fortran
+brew install netcdf
+brew install gdal --complete --enable-unsupported --with-hdf4
 </pre>
 
 Check your brew stuff
 <pre>
 brew doctor
 </pre>
-and read the given instructions.
+and follow the given instructions.
 
 To install Basemap, download the latest basemap from http://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/. Then:
 <pre>

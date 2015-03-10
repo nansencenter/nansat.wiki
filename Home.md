@@ -5,7 +5,7 @@ The main **goal** of Nansat is to facilitate:
 * easy analysis of geospatial data, and
 * efficient operational processing.
 
-Nansat is a **framework** which:
+[Nansat](http://nansencenter.github.io/nansat/) is a **framework** which:
 * Reads geospatial data from different Earth Observation satellites and from models;
 * Adds scientific meaning to the data stored in files;
 * Performs basic operations with geospatial data: geo-referencing, visualization, averaging, etc;

@@ -1,3 +1,10 @@
+#### Nansat lectures materials
+
+http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_intro.ipynb
+http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase01.ipynb
+http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase02.ipynb
+http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase03.ipynb
+
 Note that example scripts also exist under the cookbook folder.
 
 <pre><code>

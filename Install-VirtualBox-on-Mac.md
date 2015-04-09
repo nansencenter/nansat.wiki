@@ -20,7 +20,13 @@ https://www.virtualbox.org/wiki/Downloads
   * Add your shared folders for data and for code
   * Check in 'Automount'
 
+#### Connect all network drives
+
 #### Start VB
+Either select the Image and click start or open terminal and
+`VBoxHeadless -s image_name`
+To get the image name run:
+`VBoxManage list vms`
 
 #### Connect to VB from terminal
 `ssh -p 2222  vagrant@127.0.0.1 -X`
@@ -38,5 +44,13 @@ cd
 git clone https://github.com/nansencenter/nansat.git
 cd nansat
 git checkout develop
-python setup.py install
+sudo python setup.py install
+```
+
+#### Add SSH keys for easy connect
+```
+cd
+ssh-keygen -t rsa
+ssh -p 2222 vagrant@127.0.0.1 mkdir -p .ssh
+cat .ssh/id_rsa.pub | ssh -p 2222 vagrant@127.0.0.1 'cat >> .ssh/authorized_keys'
 ```

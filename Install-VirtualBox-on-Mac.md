@@ -23,16 +23,19 @@ https://www.virtualbox.org/wiki/Downloads
 #### Start VB
 
 #### Connect to VB from terminal
-ssh -p 2222  vagrant@127.0.0.1
+´´´ssh -p 2222  vagrant@127.0.0.1 -X´´´
 password: vagrant
 
 #### Make symbolic links to your shared folder in your home folder
 If Shared folder is called Work on the host (Mac) it will be mounted as /media/sf_Work in the guest. Thus, to make a symbolic link execute:
+´´´
 cd
 ln -s /media/sf_Work work
-
+´´´
 #### Download and install nansat
+´´´
 cd
 git clone https://github.com/nansencenter/nansat.git
 cd nansat
 git checkout develop
+´´´

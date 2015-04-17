@@ -102,18 +102,19 @@ In general:
 
 #### Testing core nansat functionality
 
-* Tests for Nansat, Domain, etc should be added to nansat/tests/test_module_name.py file;
-* These tests should be added as functions of classes inheriting from unittest.TestCase (e.g. DomainTest);
-* Tests sharing similar set-up may inherit from the same class which has setUp method;
+* Tests for `Nansat`, `Domain`, etc should be added to `nansat/tests/test_<module_name>.py` file;
+* These tests should be added as functions of classes inheriting from `unittest.TestCase` (e.g. `DomainTest`);
+* Tests sharing similar set-up may inherit from the same class which has a `setUp` function;
 * The core tests are run at [Travis CI](https://travis-ci.org/nansencenter/nansat) (continuous integration) which integrates with [Coveralls](https://coveralls.io/r/nansencenter/nansat) for providing test coverage
 
 #### End to end testing
 
-Products read by Nansat mappers are tested in modules within the end2end_tests folder in the repository root. These tests should have access to all the kinds of data read by nansat. Since this is a very large amount of data, and since we cannot share every data product openly, these tests are not presently executed at Travis CI. Every developer should add new end-to-end tests and execute them when new mappers or workflows are added. Unavailable test data will lead to fewer tests being executed, i.e. they won't fail because of missing data. If possible, datasets used in new tests should be made available to the Nansen Center such that we can run the full test suite.
+Products read by Nansat mappers are tested in modules within the `end2end_tests` folder in the repository root. These tests should have access to all the kinds of data read by nansat. Since this is a very large amount of data, and since we cannot share every data product openly, these tests are not presently executed at Travis CI. Every developer should add new end-to-end tests and execute them when new mappers or workflows are added. Unavailable test data will lead to fewer tests being executed, i.e. they won't fail because of missing data. If possible, datasets used in new tests should be made available to the Nansen Center such that we can run the full test suite.
 
 ##### Testing all mappers
 
 General tests checking that the mappers don't violate the functionality of nansat and checks that some specific metadata is added, are collected in the `end2end_tests.mapper_tests` module. 
 
-##### Testing specific data products
+##### Testing specific data products or workflows
 
+In typical scientific workflows, a data product is opened with Nansat and some operations are performed, e.g. adding new derived bands and exporting the results to a netcdf, or creating figures. To make sure that new versions of nansat do not harm these workflows with bugs or sudden interface changes, we collect tests for typical workflows in separate modules within the `end2end_tests` package, e.g. `test_sar`, `test_radarsat2`, etc. We encourage users and developers to add such tests to avoid such potential problems.

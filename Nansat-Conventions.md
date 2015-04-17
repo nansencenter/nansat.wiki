@@ -7,6 +7,7 @@
 1. New branch should be very specific to only one problem. It should be really short living. 
 1. Commit often.
 1. Branch often. Merge after completion of the task for this branch.
+1. Branch only from **master** or from **develop**.
 
 ### General conventions
  * Python coding style should follow [PEP-8 (General style guide)](http://www.python.org/dev/peps/pep-0008/)  and [PEP-257 (Docstrings)](http://www.python.org/dev/peps/pep-0257/)

@@ -98,8 +98,9 @@ def some_function(start = 0, stop, step = 1):
 ### Unit-tests
 
 In general:
-* Every new function must be accompanied with a test suite;
+* Every function must be accompanied with a test suite;
 * Tests should be both positive (testing that the function work as expected) and negative (testing that the function doesn't work in unforseen conditions);
+* If a function has optional arguments, separate tests for all options should be created
 
 #### Testing core nansat functionality
 

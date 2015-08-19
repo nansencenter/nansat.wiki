@@ -6,7 +6,7 @@ Follow the instructions under the Quickstart chapter, and afterwards add:
 <pre>
 brew tap homebrew/versions
 brew install hdf4 --disable-netcdf --disable-fortran
-brew install netcdf
+brew install homebrew/science/netcdf
 brew link --overwrite netcdf
 brew install gdal --complete --enable-unsupported --with-hdf4
 </pre>

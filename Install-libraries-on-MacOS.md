@@ -8,8 +8,10 @@ brew tap homebrew/versions
 brew install hdf4 --disable-netcdf --disable-fortran
 brew install homebrew/science/netcdf
 brew link --overwrite netcdf
-brew install gdal --complete --enable-unsupported --with-hdf4
+brew install gdal --with-complete --with-unsupported --with-hdf4
 </pre>
+
+Edit 19 Aug. 2015: the gdal installation fails (see https://github.com/Homebrew/homebrew/issues/42031). But poppler is (probably) not needed, so disable it by ```brew edit gdal``` and remove the line with ```depends_on "poppler"```.
 
 Check your brew stuff
 <pre>

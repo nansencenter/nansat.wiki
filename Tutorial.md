@@ -1,9 +1,10 @@
 #### Nansat lectures materials
+ * [Introduction:](https://github.com/nansencenter/nansat-lectures/blob/master/notebooks/09%20Nansat%20introduction.ipynb) - open file, preview content and foot print
+ * [Use case 1:](https://github.com/nansencenter/nansat-lectures/blob/master/notebooks/10%20Nansat%20Use%20Case%2001.ipynb) - Prepare a nice figure for publication
+ * [Use case 2:](https://github.com/nansencenter/nansat-lectures/blob/master/notebooks/11%20Nansat%20Use%20Case%2002.ipynb) - Combine different data on a map
+ * [Use case 3:](https://github.com/nansencenter/nansat-lectures/blob/master/notebooks/12%20Nansat%20Use%20Case%2003.ipynb) - Colocate various data¶
+ * [Use case 4:](https://github.com/nansencenter/nansat-lectures/blob/master/notebooks/12b%20Nansat%20Use%20Case%2004.ipynb) - Analyze OC CCI data
 
-http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_intro.ipynb
-http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase01.ipynb
-http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase02.ipynb
-http://nbviewer.ipython.org/github/nansencenter/nansat-lectures/blob/master/nansat_usecase03.ipynb
 
 Note that example scripts also exist under the cookbook folder.
 

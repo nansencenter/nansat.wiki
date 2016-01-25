@@ -6,9 +6,8 @@ These are external packages which you will need to install before installing Nan
 * [Basemap](http://matplotlib.org/basemap/)
 * [Python Imaging Library (PIL)](http://www.pythonware.com/products/pil/)
 * [GDAL](http://www.gdal.org)
+* [Pillow](https://python-pillow.github.io/)
+* [Nesrc-metadata](https://github.com/nansencenter/nersc-metadata)
+The most tricky is to install GDAL and Basemap. One can find pre-built binaries available for different platforms. However, we recommend to download the source and build GDAL on your computer for reading e.g. NetCDF or HDF5 files. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints).
 
-The most tricky part is to install GDAL. One can find pre-built binaries available for different platforms. However, we recommend to download the source and build GDAL on your computer. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints) and we also share our experience in building and installation of GDAL and other libraries on the following platforms:
-
-  * [Ubuntu](Install-libraries-on-Ubuntu)
-  * [CentOS6](https://svn.nersc.no/nansat/wiki/Nansat/Install/Linux/CentOS6)
-  * [MacOS](Install-libraries-on-MacOS) 
+Another option is to use a virtual machine managed by Virtualbox and provisioned using Vagrant and Ansible. We provide [configuration for virtual machine](https://github.com/nansencenter/nersc-vagrant) for learning and development of Nansat. Here are instructions how to initialize a virtual machine and materials for [Nansat lectures](https://github.com/nansencenter/nansat-lectures) 

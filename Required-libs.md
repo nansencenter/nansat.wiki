@@ -11,4 +11,6 @@ These are external packages which you will need to install before installing Nan
 
 The most tricky is to install GDAL and Basemap. One can find pre-built binaries available for different platforms. However, we recommend to download the source and build GDAL on your computer for reading e.g. NetCDF or HDF5 files. Some hints are given on the [GDAL web-site](http://trac.osgeo.org/gdal/wiki/BuildHints).
 
-Another option is to use a virtual machine managed by Virtualbox and provisioned using Vagrant and Ansible. We provide [configuration for virtual machine](https://github.com/nansencenter/nersc-vagrant) for learning and development of Nansat. Here are instructions how to initialize a virtual machine and materials for [Nansat lectures](https://github.com/nansencenter/nansat-lectures) 
+Another option is to use a virtual machine managed by Virtualbox and provisioned using Vagrant and Ansible. We provide [configuration for virtual machine](https://github.com/nansencenter/nersc-vagrant) for learning and development of Nansat.
+
+Here are **instructions** how to initialize a virtual machine and materials for [Nansat lectures](https://github.com/nansencenter/nansat-lectures) 

@@ -22,7 +22,6 @@ Nansat supports a lot of instruments (see nansat/mappers) and is heavily based o
 * For developers
  * [GIT-tutorial](wiki/GIT-tutorial) - brief instructions how to work with GIT with nansat
  * [nansat-dev](https://groups.google.com/forum/#!forum/nansat-dev) - mailing list and forum
- * [GeneralDescription](https://svn.nersc.no/nansat/wiki/Nansat/GeneralDescription) 
  * [Programming conventions](wiki/Nansat-Conventions)
  * [How to create a new mapper](https://github.com/nansencenter/nansat/wiki/How-to-create-a-mapper) - instructions on how to add new satellites/sensors/data types
  * Remember to document your code with clear and updated docstrings (and [create online documentation](https://github.com/nansencenter/nansat/wiki/How-to-Create-Nansat-Online-Documentation))

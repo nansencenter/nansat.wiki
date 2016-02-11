@@ -28,3 +28,5 @@ Nansat supports a lot of instruments (see nansat/mappers) and is heavily based o
  * [GDAL data model](http://gdal.org/gdal_datamodel.html)
  * [GDAL VRT file tutorial](http://www.gdal.org/gdal_vrttut.html)
  * [Create Online Documentation](https://github.com/nansencenter/nansat/wiki/How-to-Create-Nansat-Online-Documentation)
+
+Poster about Nansat can be downloaded here: ftp://ftp.nersc.no/pub/nansat/wosc2015_korosov_nansat.pdf
